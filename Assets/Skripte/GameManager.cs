@@ -25,15 +25,30 @@ public class NewMonoBehaviourScript : MonoBehaviour
         if (_playerState == playerState.isFishing)
         {
             //StartCoroutine(GoFish, currentPlayerHere.Rod.WaitingTime);
-            StartCoroutine(GoFish, player.GetComponent<GameObject>();
+            //StartCoroutine(GoFish, player.GetComponent<GameObject>());
         }
+    }
+
+    //private IEnumerator GoFish(float waitingTime)
+    //{
+    //    yield return new WaitForSeconds(waitingTime);
+    //    //float rng = Rng(0, currentPlayerHere.Rod.Level);
+    //    //float rng = Rng(0, player.rod.level);
+    //}
+
+
+
+    // just for testing:
+    public void OnClickGoFish(float rodLevel)
+    {
+        StartCoroutine("Go Fish", 5);
     }
 
     private IEnumerator GoFish(float waitingTime)
     {
         yield return new WaitForSeconds(waitingTime);
         //float rng = Rng(0, currentPlayerHere.Rod.Level);
-        float rng = Rng(0, player.rod.level);
+        //float rng = Rng(0, player.rod.level);
     }
 
     private float Rng(float min, float max)
