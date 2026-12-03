@@ -2335,7 +2335,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 410618d1682aca7418bb2426c2a0a2a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
+  _database: {fileID: 1266404142}
   player: {fileID: 1077489107}
+  _catchableFish: []
+  _rodLevel: 4
 --- !u!4 &983050421
 Transform:
   m_ObjectHideFlags: 0
@@ -3405,6 +3408,60 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1238203315}
   m_CullTransparentMesh: 1
+--- !u!1 &1266404142
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1266404143}
+  - component: {fileID: 1266404144}
+  m_Layer: 0
+  m_Name: DataBase
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1266404143
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1266404142}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1651.3643, y: 242.37259, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1266404144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1266404142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77c405f21dedf664e9cf2ecb3d67ebaa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DataBase
+  allFish:
+  - {fileID: 11400000, guid: 8532a06c144a6064a96ea30e397a0ac5, type: 2}
+  - {fileID: 11400000, guid: 7d385a6b2311a194d94056d867bc3ccd, type: 2}
+  - {fileID: 11400000, guid: 0a03489a6a2b55f4d8ceb0d2de062024, type: 2}
+  - {fileID: 11400000, guid: a75e84914f3891844846129112caf866, type: 2}
+  - {fileID: 11400000, guid: 201c31411138b504494f9c0de0a0c262, type: 2}
+  - {fileID: 11400000, guid: e8e02079759ad524fb218d446fdaf052, type: 2}
+  - {fileID: 11400000, guid: cd740397ad96b9241bddf79a9223909b, type: 2}
+  - {fileID: 11400000, guid: aae2b91880fead142bdcc239d5b4dc0e, type: 2}
+  - {fileID: 11400000, guid: cba4c6213aab16647864d492112dd59b, type: 2}
 --- !u!1 &1267183746
 GameObject:
   m_ObjectHideFlags: 0
@@ -4336,15 +4393,15 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 571413265}
-        m_TargetAssemblyTypeName: UiManager, Assembly-CSharp
-        m_MethodName: OnClickDevButton
-        m_Mode: 1
+      - m_Target: {fileID: 983050420}
+        m_TargetAssemblyTypeName: NewMonoBehaviourScript, Assembly-CSharp
+        m_MethodName: OnClickGoFish
+        m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
+          m_IntArgument: 1
+          m_FloatArgument: 1
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
@@ -5762,6 +5819,7 @@ SceneRoots:
   - {fileID: 983050421}
   - {fileID: 571413266}
   - {fileID: 211891252}
+  - {fileID: 1266404143}
   - {fileID: 2039945560}
   - {fileID: 772567691}
   - {fileID: 1732990114}

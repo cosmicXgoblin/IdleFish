@@ -8,12 +8,15 @@ public class FishSO : ScriptableObject
 {
     // FishType is the only thing that`s given when catching it
     [SerializeField] private FishType _type;
-    // depending on the FishType, the FishingManager will feetch the corresponding sprite and sizeCategory from the FishDatabase
     [SerializeField] private Sprite _sprite;
     [SerializeField] private SizeCategory _sizeCategory;
-    // with this information, it will fill in the size via rng and calculate the selling price
-    [SerializeField] private int _size;
-    [SerializeField] private float _price;
+    [SerializeField] private Rarity _rarity;
+    [SerializeField] public int rodLevel;
+
+    public string _name;
+    // with this information, it will fill in the size via rng and calculate the selling price#
+    private int _size;
+    private float _price;
 
     // für woanders dann, nur als erinnerung. vllt was wie fishcreator oder fishspawner
     private void OnCreate()
@@ -36,5 +39,15 @@ public class FishSO : ScriptableObject
     private enum SizeCategory
     {
         S, M, L, XL
+    }
+
+    private enum Rarity
+    {
+        Common,
+        Uncommon,
+        Rare,
+        Epic,
+        Legendary,
+        Mythic
     }
 }

@@ -15,5 +15,6 @@ MonoBehaviour:
   _type: 0
   _sprite: {fileID: 21300000, guid: 01b6c73fde0e5124cb29cfa1332f6e55, type: 3}
   _sizeCategory: 0
-  _size: 10
-  _price: 0
+  _rarity: 0
+  rodLevel: 0
+  _name: Sardinchen
